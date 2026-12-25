@@ -1,0 +1,43 @@
+{
+  "_note": "SMer Spotlight entries. One entry = one SMer; `slides` keeps all of that person's graphics together, in order. Only information printed on the supplied #SMerSpotlight graphics is used. `published: false` hides an entry. `featured: true` puts one entry first on the homepage and the Spotlight page. Promo slides (the Selar \"Tuition ₦15,000\" graphics) are not published because they conflict with the ₦30,000 Masterclass price; their files are kept in assets/img/spotlight/*-promo.jpg.",
+  "entries": [
+    {
+      "slug": "seshy", "featured": true, "published": true,
+      "name": "Oke Oluwashademi Sesheyon", "nickname": "Seshy", "role": "Class Representative", "id": "TSS/FC1/064",
+      "quote": "Creative, Purposeful and Resilient.",
+      "slides": [
+        { "src": "/assets/img/spotlight/seshy-1.jpg", "alt": "SMer Spotlight card: Oke Oluwashademi Sesheyon, “Seshy”, Class Representative, TSS/FC1/064. “Creative, Purposeful and Resilient.”" },
+        { "src": "/assets/img/spotlight/seshy-2.jpg", "alt": "Describe The SMer Space Academy in one sentence: “A structured academy with cutting-edge integrations training for real-world global impact and relevance.” Describe DOT in one sentence: “DOT is a diligent, big-picture strategist, with a warm, engaging and inclusive leadership style.”" },
+        { "src": "/assets/img/spotlight/seshy-3.jpg", "alt": "A myth about SMM I believed before joining: “I believed SMM was simply managing page aesthetics and alternating content types until I realized real SMM is driven by strategy, measurable result and much more.” My dream brand to work with someday: “The SMer Space.”" },
+        { "src": "/assets/img/spotlight/seshy-4.jpg", "alt": "A fun fact nobody in the cohort knows about me: “I deeply cherish memorable experiences and intentionally revisit them often, taking immense pleasure in sharing them through creative storytelling.” What “Stop Guessing, Start Hiring Right” means to me: “It means brands are moving away from uncertainty and trial-and-error recruitment to confidently connect with qualified talent trained to deliver real-world results.”" }
+      ]
+    },
+    { "slug": "izzy", "published": true, "name": "Ajogbeje Ilerioluwa", "nickname": "Izzy", "role": "Digital creative", "id": "TSS/FC1/054",
+      "slides": [ { "src": "/assets/img/spotlight/ilerioluwa-1.jpg", "alt": "SMer Spotlight card: Ajogbeje Ilerioluwa, “Izzy”, TSS/FC1/054. Handle: @Ilerioluwa, Digital creative." } ] },
+    { "slug": "mummy-go", "published": true, "name": "Chineme Amarachi Grace", "nickname": "Mummy G.O", "id": "TSS/FC1/045",
+      "slides": [ { "src": "/assets/img/spotlight/chineme-1.jpg", "alt": "SMer Spotlight card: Chineme Amarachi Grace, “Mummy G.O”, TSS/FC1/045. Handle: @Chineme Grace." } ] },
+    { "slug": "clinton", "published": true, "name": "Fagbohunlu Jesutofunmi Clinton", "nickname": "Clintonnnn", "id": "TSS/FC1/036",
+      "slides": [ { "src": "/assets/img/spotlight/clinton-1.jpg", "alt": "SMer Spotlight card: Fagbohunlu Jesutofunmi Clinton, “Clintonnnn”, TSS/FC1/036. Handle: @Clint_dah_drumz." } ] },
+    { "slug": "leekah", "published": true, "name": "Ifinedo Favour Anwuli", "nickname": "Leekah", "id": "TSS/FC1/062",
+      "slides": [ { "src": "/assets/img/spotlight/leekah-1.jpg", "alt": "SMer Spotlight card: Ifinedo Favour Anwuli, “Leekah”, TSS/FC1/062. Handle: @Just_Leekah." } ] },
+    { "slug": "hog", "published": true, "name": "Moses Oboghena", "nickname": "HOG (Hand of God)", "id": "TSS/FC1/049",
+      "slides": [ { "src": "/assets/img/spotlight/oboghena-1.jpg", "alt": "SMer Spotlight card: Moses Oboghena, “HOG (Hand of God)”, TSS/FC1/049. Handle: @_oboghena." } ] },
+    { "slug": "locke", "published": true, "name": "Oni Muhammad Abiola", "nickname": "Locke", "id": "TSS/FC1/022",
+      "slides": [ { "src": "/assets/img/spotlight/locke-1.jpg", "alt": "SMer Spotlight card: Oni Muhammad Abiola, “Locke”, TSS/FC1/022. Handle: __realtorlocke__." } ] },
+    { "slug": "sociamaven", "published": true, "name": "Olusegun Emmanuel Oluwafemi", "nickname": "SociaMaven", "id": "TSS/FC1/005",
+      "slides": [ { "src": "/assets/img/spotlight/sociamaven-1.jpg", "alt": "SMer Spotlight card: Olusegun Emmanuel Oluwafemi, “SociaMaven”, TSS/FC1/005. Handle: @oluwafemi__olusegun." } ] },
+    { "slug": "becca", "published": true, "name": "Folorunsho Oluwaferanmi Rebecca", "nickname": "Becca", "id": "TSS/FC1/020",
+      "slides": [ { "src": "/assets/img/spotlight/becca-1.jpg", "alt": "SMer Spotlight card: Folorunsho Oluwaferanmi Rebecca, “Becca”, TSS/FC1/020. Handle: @bekkkkkyrose." } ] },
+    { "slug": "squishy", "published": true, "name": "Omowonuola Hassan", "nickname": "Squishy", "id": "TSS/FC1/009",
+      "slides": [ { "src": "/assets/img/spotlight/squishy-1.jpg", "alt": "SMer Spotlight card: Omowonuola Hassan, “Squishy”, TSS/FC1/009. Handle: @theredeemedwonu." } ] },
+    {
+      "slug": "unnamed-a", "published": false, "_why": "Q&A slides supplied without this SMer's intro card or name. Add name/nickname/id (and her intro card if available), then set published: true.",
+      "name": "", "nickname": "", "id": "",
+      "slides": [
+        { "src": "/assets/img/spotlight/unnamed-a-1.jpg", "alt": "Describe The SMer Space Academy in one sentence: “An innovative academy empowering individuals with the skills, tools, and experience needed to thrive and create impact in a changing world.” Describe DOT in one sentence: “DOT is a thoughtful, results-driven leader who connects people, ideas, and opportunities to create lasting impact.”" },
+        { "src": "/assets/img/spotlight/unnamed-a-2.jpg", "alt": "A myth about SMM I believed before joining: “I used to believe social media management was simply about getting plenty of reactions and engagement on your posts.” My dream brand to work with someday: “The SMer Space.”" },
+        { "src": "/assets/img/spotlight/unnamed-a-3.jpg", "alt": "A fun fact nobody in the cohort knows about me: “I'm surprisingly competitive when I really want something.” What “Stop Guessing, Start Hiring Right” means to me: “It means moving away from assumptions and making intentional hiring decisions based on a person's actual skills, potential, values, and ability to deliver results.”" }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+{{head}}
+<meta name="theme-color" content="#FFFFFF">
+<link rel="icon" href="/assets/img/favicon.svg" type="image/svg+xml">
+<script>(function(){try{var t=localStorage.getItem('site-theme');if(t!=='dark'&&t!=='light')t=matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light';document.documentElement.dataset.theme=t;}catch(e){document.documentElement.dataset.theme='light';}document.documentElement.classList.add('js');})();</script>
+<link rel="preload" href="/assets/fonts/playfair-display-latin-900-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/inter-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/css/fonts.css">
+<link rel="stylesheet" href="/assets/css/site.css">
+<script>window.SITE_CONFIG={{config}};</script>
+</head>
+<body class="{{bodyClass}}" data-wa-number="{{whatsappNumber}}">
+<a class="skip-link" href="#main">Skip to content</a>
+<div class="topbar"><p>Stop Guessing. Start Hiring Right.</p></div>
+{{header}}
+<main id="main" tabindex="-1">
+{{main}}
+</main>
+{{footer}}
+{{waitlistModal}}
+<div class="wa" data-wa-float>
+  <div class="wa__bubble" id="wa-bubble" role="dialog" aria-label="Chat with The SMer Space" hidden>
+    <button type="button" class="wa__dismiss" data-wa-dismiss aria-label="Dismiss chat prompt"><span></span><span></span></button>
+    <p class="micro wa__label"><i class="dot dot--pulse" aria-hidden="true"></i>Need to talk?</p>
+    <p class="wa__title">Chat with <span class="b">The SMer Space</span></p>
+    <p class="wa__text">Questions about the Academy, the Rate Card or anything else? Our Admin replies on WhatsApp.</p>
+    <a class="btn btn--primary btn--sm btn--block" href="{{whatsappContext}}" target="_blank" rel="noopener" data-wa-link>Chat on WhatsApp<span class="btn__arrow" aria-hidden="true">→</span></a>
+  </div>
+  <a class="wa__fab" href="{{whatsappContext}}" target="_blank" rel="noopener" aria-label="Chat with The SMer Space on WhatsApp (opens WhatsApp)" data-wa-link>
+    <svg viewBox="0 0 32 32" aria-hidden="true"><path d="M16 3.2A12.7 12.7 0 0 0 5.1 22.4L3.3 28.8l6.6-1.7A12.7 12.7 0 1 0 16 3.2Zm0 23.2c-1.9 0-3.8-.5-5.4-1.5l-.4-.2-3.9 1 1-3.8-.3-.4A10.5 10.5 0 1 1 16 26.4Zm5.8-7.9c-.3-.2-1.9-.9-2.2-1-.3-.1-.5-.2-.7.2-.2.3-.8 1-1 1.2-.2.2-.4.2-.7.1a8.6 8.6 0 0 1-4.3-3.8c-.3-.6.3-.5.9-1.7.1-.2 0-.4 0-.6l-1-2.4c-.3-.6-.5-.5-.7-.5h-.6c-.2 0-.6.1-.9.4-.3.3-1.2 1.1-1.2 2.8s1.2 3.2 1.4 3.4c.2.2 2.4 3.7 5.8 5.2 2.2.9 3 1 4.1.8.7-.1 1.9-.8 2.2-1.5.3-.7.3-1.4.2-1.5-.1-.2-.3-.3-.6-.4Z"/></svg>
+    <span class="wa__fab-label">Chat</span>
+  </a>
+</div>
+<a class="pill" href="{{academyUrl}}/enroll" data-pill tabindex="-1" aria-hidden="true"><span>Register now</span><b>₦30,000</b><span class="pill__arrow" aria-hidden="true">→</span></a>
+<a class="to-top" href="#top" data-to-top tabindex="-1" aria-hidden="true"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 19V5M5.5 11.5 12 5l6.5 6.5"/></svg><span class="sr-only">Back to top</span></a>
+<script src="/assets/js/site.js" defer></script>
+<script type="module" src="/assets/js/fx.js"></script>
+</body>
+</html>

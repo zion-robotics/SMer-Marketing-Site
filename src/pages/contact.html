@@ -1,0 +1,61 @@
+<!--meta {"title":"Contact | The SMer Space","description":"Chat with The SMer Space on WhatsApp, explore the Academy, join the waitlist, or email thesmerspace@gmail.com for partnerships and business enquiries.","path":"/contact/","nav":"contact"} -->
+<section class="page-hero" aria-labelledby="ct-title">
+  <div class="hero__grid" aria-hidden="true"></div>
+  <div class="container">
+    <p class="crumbs micro reveal"><a href="/">Home</a> / Contact</p>
+    <h1 id="ct-title" class="display-xl reveal">Let’s <em>talk.</em></h1>
+    <p class="lead reveal" style="--i:1">Whether you’re looking to learn, hire talent, grow your brand, partner with us or simply ask a question, here’s the fastest way to reach the right person.</p>
+  </div>
+</section>
+
+<section class="section" aria-labelledby="hub-title" style="padding-top:clamp(48px,7vw,80px)">
+  <div class="container">
+    <h2 id="hub-title" class="sr-only">Choose how to reach us</h2>
+    <ul class="hub">
+      <li class="hub__item reveal"><p class="micro micro--red">Have a question?</p><h3>Chat with us</h3><p>The quickest route for general, Academy and Rate Card questions. Our Admin replies on WhatsApp.</p><p class="hub__meta">{{whatsappDisplay}}</p><a class="btn btn--primary btn--block magnetic" href="{{whatsappGeneral}}" target="_blank" rel="noopener">Chat on WhatsApp<span class="btn__arrow" aria-hidden="true">→</span></a></li>
+      <li class="hub__item reveal" style="--i:1"><p class="micro micro--red">Interested in the Academy?</p><h3>Learn about the Academy</h3><p>The Social Media Management and Strategy Masterclass: 14 modules, 2 certifications and 3 free courses.</p><p class="hub__meta">₦30,000</p><a class="btn btn--ghost btn--block" href="/academy/">Learn more<span class="btn__arrow" aria-hidden="true">→</span></a></li>
+      <li class="hub__item hub__item--academy reveal" style="--i:2"><p class="micro">Not ready to pay yet?</p><h3>Join the waitlist</h3><p>Secure your slot for Cohort 2 of the Social Media Management and Strategy Masterclass.</p><p class="hub__meta">Classes start 8 Feb 2027</p><a class="btn btn--ghost btn--block" href="/waitlist/" data-waitlist>Join Cohort 2 waitlist<span class="btn__arrow" aria-hidden="true">→</span></a></li>
+      <li class="hub__item reveal" style="--i:3"><p class="micro micro--red">Partnership or collaboration?</p><h3>Email us</h3><p>Partnerships, collaborations, proposals and formal business enquiries.</p><p class="hub__meta"><a href="{{emailHref}}">{{email}}</a></p><a class="btn btn--ghost btn--block" href="{{emailPartnership}}">Email us<span class="btn__arrow" aria-hidden="true">↗</span></a></li>
+    </ul>
+  </div>
+</section>
+
+<section class="section section--line" id="partnerships" aria-labelledby="pt-title">
+  <div class="container">
+    <div class="partner reveal">
+      <div><p class="kicker">Partnerships &amp; business enquiries</p><h2 id="pt-title" class="display-md">Let’s build <em>something together.</em></h2><p class="lead-sm" style="margin-top:16px">Interested in partnering with <span class="b">The SMer Space</span>, collaborating with us, or exploring an opportunity together? Email is the professional route for formal enquiries.</p></div>
+      <div class="partner__mail"><span class="micro">Email us</span><a href="{{emailPartnership}}" class="partner__addr">{{email}}</a><a class="btn btn--primary magnetic" href="{{emailPartnership}}"><span>Email <span class="b">The SMer Space</span></span><span class="btn__arrow" aria-hidden="true">→</span></a></div>
+    </div>
+  </div>
+</section>
+
+<section class="section section--line" aria-labelledby="msg-title">
+  <div class="container split split--top">
+    <div class="reveal">
+      <p class="kicker">Send a message</p>
+      <h2 id="msg-title" class="display-md">Tell us what you’re <em>building.</em></h2>
+      <p class="lead-sm" style="margin-top:18px">Pick a topic and write your message. General enquiries open WhatsApp with your message ready; partnership enquiries open your email app addressed to {{email}}.</p>
+    </div>
+    <form class="form reveal" style="--i:1" data-contact data-wa="{{whatsappNumber}}" data-email="{{email}}" novalidate aria-describedby="form-note">
+      <fieldset class="topics field">
+        <legend>What’s this about?</legend>
+        <label class="topic"><input type="radio" name="topic" value="Academy"><span>Academy</span></label>
+        <label class="topic"><input type="radio" name="topic" value="Agency"><span>Agency</span></label>
+        <label class="topic"><input type="radio" name="topic" value="Talent Platform"><span>Talent Platform</span></label>
+        <label class="topic"><input type="radio" name="topic" value="Partnership"><span>Partnership</span></label>
+        <label class="topic"><input type="radio" name="topic" value="General Enquiry" checked><span>General Enquiry</span></label>
+      </fieldset>
+      <div class="form__row">
+        <div class="field"><label for="f-name">Your name</label><input id="f-name" name="name" autocomplete="name" required aria-describedby="e-name"><p class="field__err" id="e-name" role="alert"></p></div>
+        <div class="field"><label for="f-email">Email address</label><input id="f-email" name="email" type="email" autocomplete="email" required aria-describedby="e-email"><p class="field__err" id="e-email" role="alert"></p></div>
+      </div>
+      <div class="field"><label for="f-company">Company / Organisation <span class="opt">(optional)</span></label><input id="f-company" name="company" autocomplete="organization"></div>
+      <div class="field"><label for="f-message">How can we help?</label><textarea id="f-message" name="message" required aria-describedby="e-message"></textarea><p class="field__err" id="e-message" role="alert"></p></div>
+      <button class="btn btn--primary magnetic" type="submit" data-send-label><span data-send-text>Send via WhatsApp</span><span class="btn__arrow" aria-hidden="true">→</span></button>
+      <p class="form__note" id="form-note" data-send-note>Sending opens WhatsApp with your message ready to send to <span class="b">The SMer Space</span> Admin ({{whatsappDisplay}}).</p>
+      <p class="form__ok" tabindex="-1" role="status"></p>
+    </form>
+  </div>
+</section>
+
+<section class="section contact-social"><div class="container">{{footerSocial}}</div></section>

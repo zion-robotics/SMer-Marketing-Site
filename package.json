@@ -1,0 +1,14 @@
+{
+  "name": "smerspace-website",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "description": "THE SMer space main website (static, zero dependencies).",
+  "scripts": {
+    "build": "node build.mjs",
+    "serve": "node serve.mjs 4180",
+    "dev": "node build.mjs && node serve.mjs 4180",
+    "test": "node tests/run.mjs",
+    "test:testimonials": "node tests/testimonials.check.mjs"
+  }
+}

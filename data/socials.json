@@ -1,0 +1,8 @@
+{
+  "_note": "Footer social tiles. One line per account: add or remove a line to add or remove a tile. icon must be one of: instagram, tiktok, youtube. Each tile opens in a new tab.",
+  "items": [
+    { "icon": "instagram", "name": "Instagram", "handle": "@thesmerspace", "url": "https://www.instagram.com/thesmerspace" },
+    { "icon": "tiktok", "name": "TikTok", "handle": "@thesmerspace", "url": "https://www.tiktok.com/@thesmerspace" },
+    { "icon": "youtube", "name": "YouTube", "handle": "@thesmerspace", "url": "https://www.youtube.com/@thesmerspace" }
+  ]
+}

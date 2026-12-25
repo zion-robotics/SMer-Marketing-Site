@@ -1,0 +1,16 @@
+{
+  "_note": "Edit before deployment: siteUrl (canonical/Open Graph URLs), academyUrl (Academy app), waitlist.endpoint/anonKey (backend), socials (confirmed URLs only).",
+  "siteUrl": "https://smerspace-website.vercel.app",
+  "academyUrl": "https://smer-space-academy-five.vercel.app",
+  "whatsapp": "2349126262410",
+  "whatsappDisplay": "+234 912 626 2410",
+  "tagline": "Stop Guessing. Start Hiring Right.",
+  "socials": [],
+  "email": "thesmerspace@gmail.com",
+  "_socialsNote": "Add ONLY confirmed official URLs, e.g. { \"label\": \"Instagram\", \"url\": \"https://...\" }. The Rate Card shows the handle 'smerspace' but the exact URLs are not confirmed, so none are published.",
+  "waitlist": {
+    "_note": "Leave endpoint empty until a backend exists. When set (e.g. a Supabase REST URL for the waitlist table), each submission is POSTed as JSON. See supabase/waitlist.sql.",
+    "endpoint": "",
+    "anonKey": ""
+  }
+}

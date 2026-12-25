@@ -1,0 +1,24 @@
+<!--meta {"title":"Blog | The SMer Space","description":"Ideas from the space: digital careers, social media, strategy, branding, AI, business and talent.","path":"/blog/","nav":"blog"} -->
+<section class="page-hero" aria-labelledby="blog-title">
+  <div class="hero__grid" aria-hidden="true"></div>
+  <div class="container">
+    <p class="crumbs micro reveal"><a href="/">Home</a> / Blog</p>
+    <h1 id="blog-title" class="display-xl reveal">Ideas from <em>the space.</em></h1>
+    <p class="lead reveal" style="--i:1">Thoughts on digital careers, social media, strategy, branding, AI, business and the future of talent.</p>
+  </div>
+</section>
+<section class="section" aria-labelledby="posts-title" style="padding-top:clamp(40px,6vw,64px)">
+  <div class="container">
+    <h2 id="posts-title" class="sr-only">Articles</h2>
+    {{blog:filters}}
+    <p id="posts-status" class="sr-only" aria-live="polite"></p>
+    {{blog:list}}
+    <p class="empty-note">Articles marked “In the works” are being written and will be published here.</p>
+  </div>
+</section>
+<section class="section section--line" aria-labelledby="topics-title">
+  <div class="container split">
+    <div class="reveal"><p class="kicker">Topics we cover</p><h2 id="topics-title" class="display-md">What we <em>write about.</em></h2></div>
+    <ul class="topic-list reveal" style="--i:1">{{blog:topics}}</ul>
+  </div>
+</section>

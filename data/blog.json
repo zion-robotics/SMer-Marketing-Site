@@ -1,0 +1,12 @@
+{
+  "_note": "status: 'published' needs a body file at content/blog/<slug>.html; 'upcoming' shows as In the works (no article page). Titles come from the website draft.",
+  "categories": ["Digital Careers", "Social Media", "Strategy", "Branding", "AI", "Business", "Talent", "The SMer Space updates"],
+  "posts": [
+    { "slug": "why-posting-is-no-longer-enough", "title": "Why Posting Is No Longer Enough for Modern SMers", "category": "Strategy", "excerpt": "The industry is moving from execution alone to strategy, business understanding and measurable outcomes.", "status": "upcoming", "featured": true },
+    { "slug": "five-skills-every-digital-professional-should-build", "title": "5 Skills Every Digital Professional Should Start Building", "category": "Digital Careers", "excerpt": "Strategy, AI, content, execution and communication are becoming increasingly connected.", "status": "upcoming" },
+    { "slug": "degree-skill-or-both", "title": "Degree, Skill or Both: What Will Actually Matter?", "category": "Digital Careers", "excerpt": "A practical look at the changing relationship between qualifications and digital capability.", "status": "upcoming" },
+    { "slug": "strategist-not-just-an-executor", "title": "What Makes Someone a Strategist, Not Just an Executor?", "category": "Strategy", "excerpt": "Understanding the difference between doing the work and understanding why the work matters.", "status": "upcoming" },
+    { "slug": "ai-is-changing-digital-work", "title": "AI Is Changing Digital Work. That Is the Point.", "category": "AI", "excerpt": "Why learning to work with AI may matter more than trying to compete against it.", "status": "upcoming" },
+    { "slug": "what-brands-should-look-for-when-hiring-smers", "title": "What Brands Should Actually Look for When Hiring SMers", "category": "Business", "excerpt": "Beyond follower counts, posting frequency and pretty feeds.", "status": "upcoming" }
+  ]
+}

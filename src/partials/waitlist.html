@@ -1,0 +1,27 @@
+<div class="wl" data-wl>
+  <div class="wl__view" data-wl-form-view>
+    <div class="wl__bar"><span class="micro">Waitlist / Cohort 2</span><span class="wl__status"><i class="dot" aria-hidden="true"></i>Cohort 2 · 2027</span></div>
+    <h2 class="wl__title" id="{{p}}-title">Cohort 2: join the waitlist</h2>
+    <p class="wl__sub">Interested in Cohort 2 but not ready to pay yet? Join the waitlist to secure your slot. Our Admin will confirm your place on WhatsApp.</p>
+    <p class="wl__next"><span class="wl__next-i" aria-hidden="true"></span>After you submit, send a DM to the Admin on WhatsApp to be added to the waitlist group.</p>
+    <form class="wl__form" novalidate data-wl-form aria-labelledby="{{p}}-title">
+      <div class="field"><label for="{{p}}-name">Full name</label><input id="{{p}}-name" name="name" autocomplete="name" required aria-describedby="{{p}}-e-name"><p class="field__err" id="{{p}}-e-name" role="alert"></p></div>
+      <div class="field"><label for="{{p}}-email">Email address</label><input id="{{p}}-email" name="email" type="email" autocomplete="email" inputmode="email" required aria-describedby="{{p}}-e-email"><p class="field__err" id="{{p}}-e-email" role="alert"></p></div>
+      <div class="field"><label for="{{p}}-phone">Phone / WhatsApp number</label><input id="{{p}}-phone" name="phone" type="tel" autocomplete="tel" inputmode="tel" placeholder="e.g. 0803 000 0000" required aria-describedby="{{p}}-e-phone"><p class="field__err" id="{{p}}-e-phone" role="alert"></p></div>
+      <button class="btn btn--primary btn--block" type="submit">Join the Cohort 2 waitlist<span class="btn__arrow" aria-hidden="true">→</span></button>
+      <p class="wl__fine">The waitlist is for people who are not ready to make payment yet. It is not enrollment: your place is confirmed by our Admin, and enrollment is completed when you pay. Ready now? <a href="{{academyUrl}}/enroll">Register now</a>.</p>
+    </form>
+  </div>
+  <div class="wl__view wl__done" data-wl-done hidden tabindex="-1" aria-labelledby="{{p}}-done">
+    <h2 class="wl__title" id="{{p}}-done">One more step.</h2>
+    <p class="wl__sub">You are not on the Cohort 2 waitlist yet. Send a DM to <span class="b">The SMer Space</span> Admin on WhatsApp. The Admin adds you to the Cohort 2 waitlist WhatsApp group, and that is when you are on the waitlist.</p>
+    <ol class="wl__steps stp stp--fixed" data-stepper>
+      <li class="is-done"><span class="sr-only">Done: </span>Your details are submitted</li>
+      <li class="is-current" aria-current="step"><span class="sr-only">Current step: </span>Send a DM to the Admin on WhatsApp</li>
+      <li>The Admin adds you to the Cohort 2 waitlist WhatsApp group<small class="stp__note">You are on the waitlist from here.</small></li>
+      <li>Complete enrollment when you are ready to pay. Payment closes Wed 3 Feb 2027.</li>
+    </ol>
+    <a class="btn btn--primary btn--block" data-wl-wa href="{{whatsappWaitlist}}" target="_blank" rel="noopener">Send a DM to the Admin<span class="btn__arrow" aria-hidden="true">→</span></a>
+    <p class="wl__fine">Opens WhatsApp with <span class="b">The SMer Space</span> Admin ({{whatsappDisplay}}) and your message ready to send.</p>
+</div>
+</div>

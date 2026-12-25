@@ -1,0 +1,178 @@
+{
+  "_note": "Team members come from the supplied “Meet The Team” graphics; one entry per person, `slides` keeps all of their graphics together. Only what is printed on the graphics is used. DOT's own team graphic leads the lineup; his fuller profile lives separately under `founder` (Founder page). Fields marked null/empty are waiting for information from DOT.",
+  "members": [
+    {
+      "slug": "titiloye-daniel",
+      "name": "Titiloye Daniel Oluwadarasimi",
+      "role": "Founder, The SMer Space",
+      "handle": "",
+      "founder": true,
+      "traits": [
+        "Founder, The SMer Space"
+      ],
+      "slides": [
+        {
+          "src": "/assets/img/team/founder-meet-the-team.jpg"
+        }
+      ]
+    },
+    {
+      "slug": "collins-oluchi",
+      "name": "Collins Oluchi",
+      "role": "Social Media Manager",
+      "handle": "@Collinsoluchi_",
+      "traits": [
+        "Always hungry to learn",
+        "Curious about everything",
+        "Music is her happy place",
+        "Quiet by nature",
+        "Probably sleeping right now"
+      ],
+      "slides": [
+        {
+          "src": "/assets/img/team/collins-oluchi.jpg"
+        }
+      ]
+    },
+    {
+      "slug": "precious-iyanuoluwa",
+      "name": "Precious Iyanuoluwa",
+      "role": "Content Strategist",
+      "handle": "@preciousiyanuoluwa",
+      "traits": [
+        "A multi-talented creative",
+        "Always creating something new",
+        "Passionate about growth and excellence",
+        "Movies and popcorn enthusiast"
+      ],
+      "slides": [
+        {
+          "src": "/assets/img/team/precious-iyanuoluwa.jpg"
+        }
+      ]
+    },
+    {
+      "slug": "cyril-winnie",
+      "name": "Cyril Winnie",
+      "role": "Video Editor",
+      "handle": "@thrive_with_winnie",
+      "traits": [
+        "A storyteller through motion",
+        "Economics and finance enthusiast",
+        "Always exploring new tech",
+        "Drawn to sound design",
+        "Learning digital marketing and AI"
+      ],
+      "slides": [
+        {
+          "src": "/assets/img/team/cyril-winnie.jpg"
+        }
+      ]
+    },
+    {
+      "slug": "isimeme-favour",
+      "name": "Isimeme Favour",
+      "role": "Content Creator",
+      "handle": "@favisi",
+      "traits": [
+        "A storyteller through visuals",
+        "Travel documentary enthusiast",
+        "Loves cinematic video creation",
+        "Dances alone in her bedroom"
+      ],
+      "slides": [
+        {
+          "src": "/assets/img/team/isimeme-favour.jpg"
+        }
+      ]
+    },
+    {
+      "slug": "asikpo-emmanuella-joseph",
+      "name": "Asikpo Emmanuella-Joseph",
+      "role": "Content Creator",
+      "handle": "@ella.Joseph._",
+      "traits": [
+        "A law graduate",
+        "Loves styling her outfits",
+        "Always dancing to music",
+        "Will window shop for fun"
+      ],
+      "slides": [
+        {
+          "src": "/assets/img/team/asikpo-emmanuella-joseph.jpg"
+        }
+      ]
+    },
+    {
+      "slug": "udofa-michael",
+      "name": "Udofa Michael",
+      "role": "Designer",
+      "handle": "@realdeal.design",
+      "traits": [
+        "A creative by heart",
+        "Loves creating AI videos",
+        "Particular about every detail",
+        "Enjoys teaching what he learns"
+      ],
+      "slides": [
+        {
+          "src": "/assets/img/team/udofa-michael.jpg"
+        }
+      ]
+    },
+    {
+      "slug": "sam-henry",
+      "name": "Sam Henry",
+      "role": "Designer",
+      "handle": "@ststudiosng",
+      "traits": [
+        "Introverted by nature",
+        "Always curious about things",
+        "Loves singing and music",
+        "Passionate about teaching others"
+      ],
+      "slides": [
+        {
+          "src": "/assets/img/team/sam-henry.jpg"
+        }
+      ]
+    },
+    {
+      "slug": "adeogun-daniel",
+      "name": "Adeogun Daniel (Zion)",
+      "role": "Web Developer",
+      "handle": "",
+      "traits": [
+        "A mechatronics engineering student",
+        "Robotics is his passion",
+        "Automation makes him happy",
+        "Building beyond the screen",
+        "Goes cycling to unwind"
+      ],
+      "slides": [
+        {
+          "src": "/assets/img/team/adeogun-daniel.jpg"
+        }
+      ]
+    }
+  ],
+  "founder": {
+    "name": "Titiloye Daniel Oluwadarasimi",
+    "known": "DOT",
+    "role": "Founder, The SMer Space",
+    "base": "Lagos, Nigeria",
+    "photo": "/assets/img/team/titiloye-daniel.jpg",
+    "slides": [
+      {
+        "src": "/assets/img/team/founder-meet-the-team.jpg",
+        "alt": "Meet The Team graphic: Titiloye Daniel Oluwadarasimi, Founder, The SMer Space."
+      }
+    ],
+    "pending": [
+      "Professional background and experience",
+      "Selected work and clients",
+      "Achievements and recognition",
+      "Links (LinkedIn, social, speaking)"
+    ]
+  }
+}

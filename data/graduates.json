@@ -1,0 +1,11 @@
+{
+  "_note": "Cohort 1 best graduating students, shown on the homepage. The section is HIDDEN while \"show\" is false (true shows it). Pictures go in public/graduates/: set \"image\" to the file name, for example \"favour.webp\". Leave \"image\" empty to show initials. To add or remove a student, add or remove a line. Names only: no matric numbers.",
+  "show": false,
+  "cohort": "Cohort 1",
+  "items": [
+    { "name": "Lawal Moyinoluwa Mary", "image": "moyinoluwa.webp" },
+    { "name": "Margaret Mafo Elujah", "image": "margaret.webp" },
+    { "name": "Uche Thankgod Omenka", "image": "uche.webp" },
+    { "name": "Favour Ifinedo", "image": "favour.webp" }
+  ]
+}

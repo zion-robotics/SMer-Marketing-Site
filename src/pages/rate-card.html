@@ -1,0 +1,49 @@
+<!--meta {"title":"Rate Card | The SMer Space","description":"The SMer Space Rate Card: The Platform (dedicated Social Media Managers from ₦100K/month) and Agency Packages (multidisciplinary creative teams from ₦300K to ₦3M/month).","path":"/rate-card/","nav":"ratecard","wa":"ratecard"} -->
+<section class="page-hero" aria-labelledby="rc-title">
+  <div class="hero__grid" aria-hidden="true"></div>
+  <div class="container">
+    <p class="crumbs micro reveal"><a href="/">Home</a> / Rate Card</p>
+    <h1 id="rc-title" class="display-xl reveal">Rate <em>Card.</em></h1>
+    <p class="lead reveal" style="--i:1">Premium social media management, creative production, strategy and growth support for brands at every stage.</p>
+    <div class="figures reveal" style="--i:2;margin-top:40px">
+      <div class="figure"><strong data-count="{{ratecard:count}}">{{ratecard:count}}</strong><span>Packages</span></div>
+      <div class="figure"><strong>{{ratecard:from}}</strong><span>Starting price / month</span></div>
+      <div class="figure"><strong data-count="{{ratecard:platformCount}}">{{ratecard:platformCount}}</strong><span>The Platform</span></div>
+      <div class="figure"><strong data-count="{{ratecard:agencyCount}}">{{ratecard:agencyCount}}</strong><span>Agency Packages</span></div>
+    </div>
+  </div>
+</section>
+
+<div class="rc-bar" data-ratecard>
+  <div class="container rc-bar__inner">
+    <div class="tabs" role="tablist" aria-label="Package categories">
+      <span class="tabs__pill" aria-hidden="true"></span>
+      <button type="button" class="tab" role="tab" aria-selected="true" data-tab="all" aria-controls="rc-platform rc-agency">All<span class="tab__count">{{ratecard:count}}</span></button>
+      <button type="button" class="tab" role="tab" aria-selected="false" tabindex="-1" data-tab="platform" aria-controls="rc-platform"><span class="tab__long">The </span>Platform<span class="tab__count">{{ratecard:platformCount}}</span></button>
+      <button type="button" class="tab" role="tab" aria-selected="false" tabindex="-1" data-tab="agency" aria-controls="rc-agency">Agency<span class="tab__count">{{ratecard:agencyCount}}</span></button>
+    </div>
+    <button type="button" class="rc-view" aria-pressed="false" aria-controls="rc-compare" title="Compare packages"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16M9 4v16M15 4v16"/></svg><span>Compare packages</span></button>
+  </div>
+</div>
+
+<div class="container" id="packages">
+  {{ratecard:sections}}
+  <section class="rc-compare" id="rc-compare" hidden aria-labelledby="cmp-title">
+    <div class="rc-cat__head"><p class="micro">Side by side</p><h2 id="cmp-title" class="display-md">Compare packages</h2><p class="lead-sm">Key details from each package. Full inclusions are on each package card.</p></div>
+    {{ratecard:compare}}
+  </section>
+
+  <div class="rc-notes">
+    <div class="rc-note reveal"><h3>How to start</h3><p>Choose a package and tap “Enquire on WhatsApp”. Your message is pre-filled with the package name and price.</p></div>
+    <div class="rc-note reveal" style="--i:1"><h3>Pricing</h3><p>All prices are in Naira, per month, exactly as published in the Rate Card.</p></div>
+    <div class="rc-note reveal" style="--i:2"><h3>Not sure which fits?</h3><p><a href="{{whatsappRateCard}}" target="_blank" rel="noopener" style="color:var(--ink);text-decoration:underline;text-underline-offset:3px">Message us</a> with your goals and we’ll point you to the right package.</p></div>
+  </div>
+</div>
+
+<section class="band" aria-labelledby="band-title" style="margin-top:clamp(64px,9vw,112px)">
+  <div class="container">
+    <p class="kicker reveal"><span class="b">The SMer Space</span> Agency</p>
+    <h2 id="band-title" class="display-lg reveal">Stop guessing. <em>Start hiring right.</em></h2>
+    <div class="actions reveal" style="--i:1"><a class="btn btn--white magnetic" href="{{whatsappRateCard}}" target="_blank" rel="noopener">Enquire on WhatsApp<span class="btn__arrow" aria-hidden="true">→</span></a><a class="btn btn--light" href="/agency/">About the Agency</a></div>
+  </div>
+</section>
