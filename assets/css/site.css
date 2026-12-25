@@ -2550,3 +2550,8 @@ ol.stp.stp.stp strong { display: block; margin: 0 0 4px; }
 li.pillar, .decide { padding-left: 20px !important; }
 .cd__box { padding-top: 12px !important; padding-bottom: 10px !important; }
 .t-card { padding-top: 24px !important; }
+
+/* Closing band: one centred column */
+.band { text-align: center; }
+.band h2, .band p { margin-left: auto; margin-right: auto; }
+.band .actions { justify-content: center; }
