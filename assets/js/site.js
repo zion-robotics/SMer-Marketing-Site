@@ -214,9 +214,9 @@
     if (!wlCfg.endpoint) return false;
     const headers = { 'Content-Type': 'application/json', Prefer: 'return=minimal' };
     if (wlCfg.anonKey) { headers.apikey = wlCfg.anonKey; headers.Authorization = `Bearer ${wlCfg.anonKey}`; }
-    const { synced, ...row } = entry;
+    const row = { name: entry.full_name, email: entry.email, phone: entry.phone, signup_type: 'Aspiring SMM' };
     const res = await fetch(wlCfg.endpoint, { method: 'POST', headers, body: JSON.stringify(row) });
-    return res.ok;
+    return res.ok || res.status === 409;
   }
   async function saveWaitlist(entry) {
     const box = outbox.read(); box.push({ ...entry, synced: false }); outbox.write(box);
@@ -242,7 +242,17 @@
       const d = Object.fromEntries(new FormData(f));
       const entry = { id: uid(), full_name: d.name.trim(), email: d.email.trim().toLowerCase(), phone: d.phone.trim(), interest: 'Cohort 2 waitlist', cohort: 'Cohort 2', joined_at: new Date().toISOString(), status: WL_STATUSES[0], source: location.pathname };
       const btn = $('button[type="submit"]', f); btn.disabled = true;
-      await saveWaitlist(entry);
+      let saved = false;
+      try { saved = await sendEntry(entry); } catch {}
+      let err = f.querySelector('[data-wl-error]');
+      if (!err) {
+        err = document.createElement('p');
+        err.setAttribute('data-wl-error', '');
+        err.setAttribute('role', 'alert');
+        f.append(err);
+      }
+      err.textContent = saved ? '' : 'We could not save your details. Check your connection and try again.';
+      if (!saved) { btn.disabled = false; return; }
       if (!waBtn.dataset.base) waBtn.dataset.base = waBtn.href;
       const base = new URL(waBtn.dataset.base), msg = base.searchParams.get('text') || '';
       waBtn.href = `${base.origin}${base.pathname}?text=${encodeURIComponent(`${msg}\n\nName: ${entry.full_name}\nEmail: ${entry.email}\nPhone / WhatsApp: ${entry.phone}\nWaitlist: Cohort 2`)}`;

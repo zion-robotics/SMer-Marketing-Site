@@ -12,6 +12,16 @@ const ROOT = dirname(fileURLToPath(import.meta.url));
 const OUT = join(ROOT, 'dist');
 const read = (p) => readFileSync(join(ROOT, p), 'utf8');
 const site = JSON.parse(read('data/site.json'));
+
+if (existsSync(join(ROOT, '.env'))) process.loadEnvFile(join(ROOT, '.env'));
+const { SUPABASE_URL, SUPABASE_PUBLISHABLE_KEY, SUPABASE_TABLE = 'waitlist' } = process.env;
+if (SUPABASE_URL && SUPABASE_PUBLISHABLE_KEY) {
+  site.waitlist = {
+    endpoint: `${SUPABASE_URL.replace(/\/$/, '')}/rest/v1/${SUPABASE_TABLE}`,
+    anonKey: SUPABASE_PUBLISHABLE_KEY,
+  };
+}
+
 const blog = JSON.parse(read('data/blog.json'));
 const esc = (s) => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
 const wa = (text) => `https://wa.me/${site.whatsapp}?text=${encodeURIComponent(text)}`;
