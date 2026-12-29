@@ -1,7 +1,5 @@
 // Motion layer (GSAP, Lenis, Three.js, spotlight cards) and the Academy (LMS) notice.
-import './vendor/gsap.min.js';
-import './vendor/ScrollTrigger.min.js';
-import Lenis from './vendor/lenis.mjs';
+import Lenis from './vendor/lenis.js';
 
 const calm = matchMedia('(prefers-reduced-motion: reduce)').matches;
 const fine = matchMedia('(hover: hover) and (pointer: fine)').matches;
