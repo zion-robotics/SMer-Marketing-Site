@@ -379,8 +379,8 @@ function withCsp(html) {
   const hashes = [...html.matchAll(/<script>([\s\S]*?)<\/script>/g)].map((m) => `'sha256-${createHash('sha256').update(m[1]).digest('base64')}'`);
   let api = '';
   try { if (site.waitlist?.endpoint) api = ' ' + new URL(site.waitlist.endpoint).origin; } catch { /* bad URL: waitlist falls back to WhatsApp */ }
-  const csp = [`default-src 'self'`, `script-src 'self' ${hashes.join(' ')}`.trim(), `style-src 'self' 'unsafe-inline'`,
-    `font-src 'self'`, `img-src 'self' data:`, `connect-src 'self'${api}`, `object-src 'none'`, `base-uri 'self'`, `form-action 'self'`].join('; ');
+  const csp = [`default-src 'self'`, `script-src 'self' https://connect.facebook.net ${hashes.join(' ')}`.trim(), `style-src 'self' 'unsafe-inline'`,
+    `font-src 'self'`, `img-src 'self' data: https://www.facebook.com`, `connect-src 'self' https://connect.facebook.net https://www.facebook.com${api}`, `object-src 'none'`, `base-uri 'self'`, `form-action 'self'`].join('; ');
   return html.replace('<meta charset="UTF-8">', `<meta charset="UTF-8">\n<meta http-equiv="Content-Security-Policy" content="${csp}">`);
 }
 
