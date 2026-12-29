@@ -8,7 +8,7 @@ const fine = matchMedia('(hover: hover) and (pointer: fine)').matches;
 const { gsap, ScrollTrigger } = window;
 
 /* Leaving-to-LMS notice, shown once per visit */
-const ACADEMY = 'smer-space-academy-five.vercel.app';
+const ACADEMY = 'academy.smerspace.com';
 const dlg = document.createElement('dialog');
 dlg.className = 'lms';
 dlg.setAttribute('aria-labelledby', 'lms-t');

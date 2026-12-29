@@ -1,7 +1,7 @@
 {
   "_note": "Edit before deployment: siteUrl (canonical/Open Graph URLs), academyUrl (Academy app), waitlist.endpoint/anonKey (backend), socials (confirmed URLs only).",
   "siteUrl": "https://smerspace-website.vercel.app",
-  "academyUrl": "https://smer-space-academy-five.vercel.app",
+  "academyUrl": "https://academy.smerspace.com",
   "whatsapp": "2349126262410",
   "whatsappDisplay": "+234 912 626 2410",
   "tagline": "Stop Guessing. Start Hiring Right.",
